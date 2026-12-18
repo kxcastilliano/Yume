@@ -21,7 +21,7 @@ if (merchCard == null)
             int rnd = UnityEngine.Random.Range(1, 101);
             for (int i = 0; i < gacha.Length; i++) 
             { 
-                if (gacha[i].rate <= rnd)
+                if (rnd <= gacha[i].rate)
                 {
                     cards.merch = Reward(gacha[i].rarity);
                     return;
